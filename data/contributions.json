@@ -1,7 +1,7 @@
 {
  "stats": {
   "user": "jcareydev",
-  "total": 575,
+  "total": 576,
   "active_days": 44,
   "current_streak": 1,
   "longest_streak": 14,
@@ -10,7 +10,7 @@
    "count": 62
   },
   "from": "2025-11-30",
-  "to": "2026-11-29"
+  "to": "2026-11-30"
  },
  "days": [
   {
@@ -1836,7 +1836,12 @@
   {
    "date": "2026-11-29",
    "level": 1,
-   "count": 1
+   "count": 2
+  },
+  {
+   "date": "2026-11-30",
+   "level": 0,
+   "count": 0
   }
  ]
 }
